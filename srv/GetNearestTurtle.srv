@@ -1,0 +1,12 @@
+# Send: the current (main) turtle location and angle (x, y, theta)
+# Recieve: the closest turtle location and the angle in what angle he is relative to the main turtle
+
+float32 x
+float32 y
+float32 theta
+---
+float32 closest_turtle_x
+float32 closest_turtle_y
+float32 relative_angle
+
+

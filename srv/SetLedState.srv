@@ -1,0 +1,6 @@
+
+bool light_first_led
+bool light_second_led
+bool light_third_led
+---
+bool success
